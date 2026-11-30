@@ -9,7 +9,7 @@ window.VIDEOS = {
     "id": "UCCXaTGdT28P09_WMwT2Z-8Q",
     "handle": "jovian_explorer",
     "title": "Jovian Explorer",
-    "subscribers": "38",
+    "subscribers": "",
     "playlists": [
       {
         "id": "PLAhv0Xi9T5rw",
@@ -39,12 +39,12 @@ window.VIDEOS = {
       {
         "id": "PLId4H9D2tDYU",
         "title": "Science",
-        "count": 28
+        "count": 29
       },
       {
         "id": "PLeDUJ_o66ZlY",
         "title": "Astronomy",
-        "count": 107
+        "count": 113
       },
       {
         "id": "PLGZDzv6-DDT4",
@@ -55,9 +55,65 @@ window.VIDEOS = {
   },
   "videos": [
     {
+      "id": "rZvWLFpa6j4",
+      "title": "Gaia DR4: ESA Schedules Its Largest Data Release for 2 December",
+      "views": 2,
+      "short": true,
+      "date": "2026-11-30",
+      "description": "ESA says that Gaia Data Release 4 (DR4), the mission's first principal data release, is scheduled for Wednesday 2 December 2026, with a live broadcast on ESA Web TV from 14:45 to 16:30 CET (19:15 to 21:00 IST by our…"
+    },
+    {
+      "id": "T51I1QEljIY",
+      "title": "SN 2026ahvu: Type Ia Supernova in Galaxy NGC 1433, 50 Million Light-Years Away",
+      "views": 246,
+      "short": true,
+      "date": "2026-11-28",
+      "description": "A star has exploded in the barred spiral galaxy NGC 1433, and astronomers are watching it brighten. The supernova, named SN 2026ahvu, was discovered on 2 November 2026 by the Asteroid Terrestrial-impact Last Alert…"
+    },
+    {
+      "id": "Ite0gbN8kzA",
+      "title": "Hubble Space Telescope Reentry: NASA Asks Industry for Rescue Ideas Before 2032",
+      "views": 524,
+      "short": true,
+      "date": "2026-11-28",
+      "description": "NASA has asked industry how to boost, service or safely retire the Hubble Space Telescope, and replies close on Monday, 30 November 2026, at 3 p.m. EST. This Short explains why Hubble is slowly falling. The orbit…"
+    },
+    {
+      "id": "kMmC5_jtjnc",
+      "title": "Starship's Payload Capacity and What It Could Mean for Military Logistics",
+      "views": 148,
+      "short": true,
+      "date": "2026-11-27",
+      "description": "This Short compares Starship's design payload with a C-17 transport aircraft and with what the US Air Force Research Laboratory studies. Starship is designed to lift more than 100 tonnes to low Earth orbit, and a C-17…"
+    },
+    {
+      "id": "ZA2nOFTEDrY",
+      "title": "Shenzhou-24 Takes Pakistan's First Astronaut to China's Tiangong Space Station",
+      "views": 649,
+      "short": true,
+      "date": "2026-11-27",
+      "description": "China has launched Shenzhou-24, and for the first time a foreign astronaut is on board. Muhammad Zeeshan Ali, a former Pakistan Air Force pilot, lifted off with commander Tang Hongbo and flight engineer Wu Yi on a Long…"
+    },
+    {
+      "id": "2jLyUNKPRTQ",
+      "title": "Mariner 4 and COSMIC-2: How Bent Radio Signals Measure Mars and Earth's Air",
+      "views": 168,
+      "short": true,
+      "date": "2026-11-27",
+      "description": "In July 1965, NASA's Mariner 4 passed behind Mars, so its radio signal crossed the Martian atmosphere on the way to Earth. Kliore and colleagues observed changes in the frequency, phase and amplitude of the signal and…"
+    },
+    {
+      "id": "imofoA1DJlI",
+      "title": "ESCAPADE: NASA's Twin Mars Probes Slingshot Past Earth Using Gravity and an Engine Burn",
+      "views": 173,
+      "short": true,
+      "date": "2026-11-26",
+      "description": "NASA's two ESCAPADE spacecraft recently swung past Earth on their way to Mars. They launched on 13 November 2025 on a Blue Origin New Glenn rocket, when Earth and Mars were on opposite sides of the Sun. NASA explains…"
+    },
+    {
       "id": "Rv60Hdl3UuE",
       "title": "Geminids 2026: Shooting Stars From an Asteroid, Peak on 14 December",
-      "views": 67,
+      "views": 75,
       "short": true,
       "date": "2026-11-20",
       "description": "Most meteor showers are produced by dust from comets, whereas NASA states that the Geminids originate from the asteroid 3200 Phaethon, about 5.1 km across, which orbits the Sun once every 1.4 years. Since Phaethon…"
@@ -65,7 +121,7 @@ window.VIDEOS = {
     {
       "id": "q5O7tl6ft4M",
       "title": "Supermoon Rises Beside the Pleiades on 24 November 2026",
-      "views": 161,
+      "views": 175,
       "short": true,
       "date": "2026-11-20",
       "description": "The full Moon of 24 November 2026 occurs at 14:54 UTC (20:23 IST by our conversion) and NASA lists it as a supermoon, a full Moon that comes within about 90 percent of perigee. NASA gives the Moon's perigee as about…"
@@ -73,7 +129,7 @@ window.VIDEOS = {
     {
       "id": "sgSaCbHHeFk",
       "title": "What Happened to Vulcan's 40 Amazon Leo Satellites?",
-      "views": 29,
+      "views": 30,
       "short": true,
       "date": "2026-11-19",
       "description": "What happened to Vulcan's 40 Amazon Leo satellites? They never reached orbit. ULA's Vulcan lifted off from Cape Canaveral at 17:40 UTC on 15 November 2026 and suffered an anomaly about 10 minutes into the flight; the…"
@@ -89,7 +145,7 @@ window.VIDEOS = {
     {
       "id": "Ez36C62S2l4",
       "title": "The Sun Is 400 Times Wider Than the Moon, So Why Do They Match?",
-      "views": 888,
+      "views": 890,
       "short": true,
       "date": "2026-11-18",
       "description": "Why do the Sun and the Moon look the same size in our sky? NASA notes that the Sun's diameter is about 400 times the Moon's and that the Sun is also almost 400 times farther away, so the two fill nearly the same angle.…"
@@ -121,7 +177,7 @@ window.VIDEOS = {
     {
       "id": "U8GSUbmZMoQ",
       "title": "Can a Spacecraft Touch the Sun? Parker Already Has",
-      "views": 236,
+      "views": 237,
       "short": true,
       "date": "2026-11-17",
       "description": "Can a spacecraft touch the Sun? NASA's Parker Solar Probe already has. The Sun's visible surface is about 5,500 degrees Celsius, but the corona above it reaches up to 2 million. NASA calls the reason one of the greatest…"
@@ -137,7 +193,7 @@ window.VIDEOS = {
     {
       "id": "lNtW5mGDplk",
       "title": "What Would Happen If You Fell Into Jupiter?",
-      "views": 55,
+      "views": 57,
       "short": true,
       "date": "2026-11-17",
       "description": "Jupiter has no ground to land on. It is mostly hydrogen and helium, so a falling craft just sinks through thicker and hotter gas. In December 1995, NASA's Galileo probe did exactly that, dropping by parachute into the…"
@@ -161,7 +217,7 @@ window.VIDEOS = {
     {
       "id": "S8uHzogc6LE",
       "title": "Why Are There No Green Stars?",
-      "views": 41,
+      "views": 43,
       "short": true,
       "date": "2026-11-16",
       "description": "Why are there no green stars? The Sun's light peaks near 500 nanometers (green-cyan), yet the Sun looks white (NASA Goddard), because a star emits a broad blackbody spread of every colour at once: even at the green peak…"
@@ -169,7 +225,7 @@ window.VIDEOS = {
     {
       "id": "y_dZMoW4cfs",
       "title": "What Happens to Your Body in Space Without a Spacesuit?",
-      "views": 1037,
+      "views": 1000,
       "short": true,
       "date": "2026-11-16",
       "description": "Space without a suit is not instant death. Above about 63,000 feet, air pressure falls below the vapor pressure of water at body temperature. Then water in your tissues begins to vaporize, a process called ebullism. It…"
@@ -177,7 +233,7 @@ window.VIDEOS = {
     {
       "id": "L1588F_HC3Y",
       "title": "Did NASA Invent the Cordless Drill?",
-      "views": 86,
+      "views": 88,
       "short": true,
       "date": "2026-11-15",
       "description": "NASA did not invent the cordless drill. Black and Decker unveiled the first cordless power tools in 1961, years before Apollo landed on the Moon. Then, in the 1960s, NASA asked the company for a drill that astronauts…"
@@ -185,7 +241,7 @@ window.VIDEOS = {
     {
       "id": "3_Q4s-xXXgE",
       "title": "Euclid Was Hunting Dark Matter and Found a Comet",
-      "views": 28,
+      "views": 30,
       "short": true,
       "date": "2026-11-15",
       "description": "Euclid was built to reveal the hidden influence of dark matter and dark energy, yet in images taken between 16 and 24 September 2026 the ESA space telescope caught its first previously unknown comet, C/2026 S1 (Euclid),…"
@@ -305,7 +361,7 @@ window.VIDEOS = {
     {
       "id": "1sEr94Jmw8Y",
       "title": "India's Own Space Station: First Module Targeted for 2028",
-      "views": 61,
+      "views": 62,
       "short": true,
       "date": "2026-11-05",
       "description": "NASA plans to run the ISS through 2030. India is building its own, the Bharatiya Antariksh Station. In September 2024, the Union Cabinet approved its first part, the base module. It would orbit Earth in low Earth orbit,…"
@@ -313,7 +369,7 @@ window.VIDEOS = {
     {
       "id": "2wYYnV_fUaY",
       "title": "NASA's Swift Observatory Has Re-entered the Atmosphere After Almost 22 Years",
-      "views": 58,
+      "views": 60,
       "short": true,
       "date": "2026-11-05",
       "description": "NASA's Neil Gehrels Swift Observatory, launched in 2004 to study gamma-ray bursts, re-entered Earth's atmosphere on 4 November 2026 at 7:39 a.m. EST (12:39 UT, 6:09 p.m. IST) over the North Sumatra region of Indonesia,…"
@@ -465,7 +521,7 @@ window.VIDEOS = {
     {
       "id": "ipNj2L6JHs0",
       "title": "NISAR Explained: NASA-ISRO Radar Satellite, Venezuela Earthquakes and Anak Krakatau in 2026",
-      "views": 12,
+      "views": 13,
       "duration": "5:59",
       "date": "2026-10-27",
       "description": "NISAR is a radar satellite built by NASA and ISRO. ISRO's GSLV-F16 launched it from Sriharikota on 30 July 2025, and NASA released its first images on 25 September 2025. In this video, we follow what the mission has…"
@@ -481,7 +537,7 @@ window.VIDEOS = {
     {
       "id": "wBxBrvOoluw",
       "title": "Gaganyaan G1 Explained: What ISRO's Uncrewed Flight With Vyommitra Must Prove",
-      "views": 50,
+      "views": 55,
       "duration": "6:33",
       "date": "2026-10-27",
       "description": "Before astronauts fly on Gaganyaan, ISRO plans an uncrewed rehearsal called G1. ISRO's latest statement, on 16 October 2026, says it is \"targeted for launch in 2026\", and a government reply of 6 August 2026 places it in…"
@@ -553,7 +609,7 @@ window.VIDEOS = {
     {
       "id": "U3fgxDJr9Y8",
       "title": "How Fiber Optics Work: Kao, Corning, Erbium Amplifiers and the Internet Under the Sea",
-      "views": 30,
+      "views": 33,
       "duration": "5:53",
       "date": "2026-10-26",
       "description": "How can a flash of light cross an ocean inside a thread of glass? In this video, we follow how that became possible, from a water jet in Geneva in 1841 to the amplifiers in today's cables, using primary sources: the…"
@@ -697,7 +753,7 @@ window.VIDEOS = {
     {
       "id": "RbFhBYpE9JY",
       "title": "Starlink and the Geomagnetic Storm of February 2022: Why 38 Satellites Were Lost",
-      "views": 60,
+      "views": 61,
       "duration": "5:46",
       "date": "2026-10-25",
       "description": "How can a storm that most people on the ground never noticed bring down 38 new satellites? On 3 February 2022 a Falcon 9 launched 49 Starlink satellites into a low orbit near 210 km, from which they raise themselves to…"
@@ -729,7 +785,7 @@ window.VIDEOS = {
     {
       "id": "Axm2vgJM--w",
       "title": "Mangalyaan (Mars Orbiter Mission) Explained: India's First Journey to Mars, 2013 to 2022",
-      "views": 42,
+      "views": 43,
       "duration": "6:16",
       "date": "2026-10-24",
       "description": "Reaching another planet asks a spacecraft to leave Earth, cross hundreds of millions of kilometres on its own, and then brake hard enough at the right moment to be captured. India's Mars Orbiter Mission, often called…"
@@ -914,13 +970,13 @@ window.VIDEOS = {
     {
       "id": "dw6lO5pBSpY",
       "title": "BepiColombo at Mercury Explained: Orbit on 21 November 2026",
-      "views": 36,
+      "views": 46,
       "duration": "5:27"
     },
     {
       "id": "O0yMsHIyIA4",
       "title": "Europa Clipper Explained: The Ocean, the December 2026 Earth Flyby and 49 Europa Flybys",
-      "views": 4,
+      "views": 5,
       "duration": "5:22"
     },
     {
@@ -968,7 +1024,7 @@ window.VIDEOS = {
     {
       "id": "D5s1jYEszwc",
       "title": "Gaganyaan Explained: How ISRO Tests the Escape System, Parachutes and Crew",
-      "views": 52,
+      "views": 58,
       "duration": "5:59"
     },
     {
@@ -992,19 +1048,19 @@ window.VIDEOS = {
     {
       "id": "odaeJVsDX14",
       "title": "Mars and Jupiter One Finger Apart in Leo: 16 November 2026, India",
-      "views": 91,
+      "views": 92,
       "short": true
     },
     {
       "id": "rcxHW-o7mJE",
       "title": "What Are China's Four Pathfinder Satellites Testing in Orbit?",
-      "views": 34,
+      "views": 35,
       "short": true
     },
     {
       "id": "UIrYRPlh3Uk",
       "title": "Gaganyaan G1: How the Indian Navy Will Recover the Crew Module From the Sea",
-      "views": 415,
+      "views": 417,
       "short": true
     },
     {
@@ -1104,5 +1160,5 @@ window.VIDEOS = {
       "short": true
     }
   ],
-  "updated": "2026-11-24"
+  "updated": "2026-11-30"
 };
