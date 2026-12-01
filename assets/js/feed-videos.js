@@ -9,7 +9,7 @@ window.VIDEOS = {
     "id": "UCCXaTGdT28P09_WMwT2Z-8Q",
     "handle": "jovian_explorer",
     "title": "Jovian Explorer",
-    "subscribers": "",
+    "subscribers": "39",
     "playlists": [
       {
         "id": "PLAhv0Xi9T5rw",
@@ -57,7 +57,7 @@ window.VIDEOS = {
     {
       "id": "rZvWLFpa6j4",
       "title": "Gaia DR4: ESA Schedules Its Largest Data Release for 2 December",
-      "views": 2,
+      "views": 12,
       "short": true,
       "date": "2026-11-30",
       "description": "ESA says that Gaia Data Release 4 (DR4), the mission's first principal data release, is scheduled for Wednesday 2 December 2026, with a live broadcast on ESA Web TV from 14:45 to 16:30 CET (19:15 to 21:00 IST by our…"
@@ -89,7 +89,7 @@ window.VIDEOS = {
     {
       "id": "ZA2nOFTEDrY",
       "title": "Shenzhou-24 Takes Pakistan's First Astronaut to China's Tiangong Space Station",
-      "views": 649,
+      "views": 650,
       "short": true,
       "date": "2026-11-27",
       "description": "China has launched Shenzhou-24, and for the first time a foreign astronaut is on board. Muhammad Zeeshan Ali, a former Pakistan Air Force pilot, lifted off with commander Tang Hongbo and flight engineer Wu Yi on a Long…"
@@ -185,7 +185,7 @@ window.VIDEOS = {
     {
       "id": "Ncf513UPIqY",
       "title": "RemoveDEBRIS: How a Net Caught a Test Satellite in 2018",
-      "views": 42,
+      "views": 43,
       "short": true,
       "date": "2026-11-17",
       "description": "The University of Surrey said on 19 September 2018 that the RemoveDEBRIS satellite had used its on-board net in orbit, which it called the first demonstration in human history of active debris removal technology; the…"
@@ -753,7 +753,7 @@ window.VIDEOS = {
     {
       "id": "RbFhBYpE9JY",
       "title": "Starlink and the Geomagnetic Storm of February 2022: Why 38 Satellites Were Lost",
-      "views": 61,
+      "views": 62,
       "duration": "5:46",
       "date": "2026-10-25",
       "description": "How can a storm that most people on the ground never noticed bring down 38 new satellites? On 3 February 2022 a Falcon 9 launched 49 Starlink satellites into a low orbit near 210 km, from which they raise themselves to…"
@@ -982,7 +982,7 @@ window.VIDEOS = {
     {
       "id": "MeRZcWfs1EQ",
       "title": "The Indian Monsoon Explained: Sea Breeze or Moving Tropical Rain Belt (ITCZ)?",
-      "views": 12,
+      "views": 13,
       "duration": "6:16"
     },
     {
@@ -1036,7 +1036,7 @@ window.VIDEOS = {
     {
       "id": "fSU9F9by2PA",
       "title": "Auroras Explained: Their Colours, the May 2024 Superstorm and the Red Glow over Ladakh",
-      "views": 6,
+      "views": 8,
       "duration": "5:49"
     },
     {
@@ -1160,5 +1160,5 @@ window.VIDEOS = {
       "short": true
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 };
