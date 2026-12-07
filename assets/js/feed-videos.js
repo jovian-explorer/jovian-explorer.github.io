@@ -55,9 +55,17 @@ window.VIDEOS = {
   },
   "videos": [
     {
+      "id": "UGiot0zdIT8",
+      "title": "MDA CHORUS Radar Satellites: Falcon 9 Launch Scheduled No Earlier Than 4 December",
+      "views": 363,
+      "short": true,
+      "date": "2026-12-04",
+      "description": "MDA's CHORUS Earth-observation constellation, two radar satellites, is listed on a SpaceX Falcon 9 launch from Space Launch Complex 40 at Cape Canaveral, no earlier than 4 December 2026 at 12:55 UTC (18:25 IST by our…"
+    },
+    {
       "id": "rZvWLFpa6j4",
       "title": "Gaia DR4: ESA Schedules Its Largest Data Release for 2 December",
-      "views": 12,
+      "views": 81,
       "short": true,
       "date": "2026-11-30",
       "description": "ESA says that Gaia Data Release 4 (DR4), the mission's first principal data release, is scheduled for Wednesday 2 December 2026, with a live broadcast on ESA Web TV from 14:45 to 16:30 CET (19:15 to 21:00 IST by our…"
@@ -65,7 +73,7 @@ window.VIDEOS = {
     {
       "id": "T51I1QEljIY",
       "title": "SN 2026ahvu: Type Ia Supernova in Galaxy NGC 1433, 50 Million Light-Years Away",
-      "views": 246,
+      "views": 249,
       "short": true,
       "date": "2026-11-28",
       "description": "A star has exploded in the barred spiral galaxy NGC 1433, and astronomers are watching it brighten. The supernova, named SN 2026ahvu, was discovered on 2 November 2026 by the Asteroid Terrestrial-impact Last Alert…"
@@ -73,7 +81,7 @@ window.VIDEOS = {
     {
       "id": "Ite0gbN8kzA",
       "title": "Hubble Space Telescope Reentry: NASA Asks Industry for Rescue Ideas Before 2032",
-      "views": 524,
+      "views": 526,
       "short": true,
       "date": "2026-11-28",
       "description": "NASA has asked industry how to boost, service or safely retire the Hubble Space Telescope, and replies close on Monday, 30 November 2026, at 3 p.m. EST. This Short explains why Hubble is slowly falling. The orbit…"
@@ -81,7 +89,7 @@ window.VIDEOS = {
     {
       "id": "kMmC5_jtjnc",
       "title": "Starship's Payload Capacity and What It Could Mean for Military Logistics",
-      "views": 148,
+      "views": 149,
       "short": true,
       "date": "2026-11-27",
       "description": "This Short compares Starship's design payload with a C-17 transport aircraft and with what the US Air Force Research Laboratory studies. Starship is designed to lift more than 100 tonnes to low Earth orbit, and a C-17…"
@@ -89,7 +97,7 @@ window.VIDEOS = {
     {
       "id": "ZA2nOFTEDrY",
       "title": "Shenzhou-24 Takes Pakistan's First Astronaut to China's Tiangong Space Station",
-      "views": 650,
+      "views": 651,
       "short": true,
       "date": "2026-11-27",
       "description": "China has launched Shenzhou-24, and for the first time a foreign astronaut is on board. Muhammad Zeeshan Ali, a former Pakistan Air Force pilot, lifted off with commander Tang Hongbo and flight engineer Wu Yi on a Long…"
@@ -105,7 +113,7 @@ window.VIDEOS = {
     {
       "id": "imofoA1DJlI",
       "title": "ESCAPADE: NASA's Twin Mars Probes Slingshot Past Earth Using Gravity and an Engine Burn",
-      "views": 173,
+      "views": 177,
       "short": true,
       "date": "2026-11-26",
       "description": "NASA's two ESCAPADE spacecraft recently swung past Earth on their way to Mars. They launched on 13 November 2025 on a Blue Origin New Glenn rocket, when Earth and Mars were on opposite sides of the Sun. NASA explains…"
@@ -113,7 +121,7 @@ window.VIDEOS = {
     {
       "id": "Rv60Hdl3UuE",
       "title": "Geminids 2026: Shooting Stars From an Asteroid, Peak on 14 December",
-      "views": 75,
+      "views": 83,
       "short": true,
       "date": "2026-11-20",
       "description": "Most meteor showers are produced by dust from comets, whereas NASA states that the Geminids originate from the asteroid 3200 Phaethon, about 5.1 km across, which orbits the Sun once every 1.4 years. Since Phaethon…"
@@ -121,7 +129,7 @@ window.VIDEOS = {
     {
       "id": "q5O7tl6ft4M",
       "title": "Supermoon Rises Beside the Pleiades on 24 November 2026",
-      "views": 175,
+      "views": 176,
       "short": true,
       "date": "2026-11-20",
       "description": "The full Moon of 24 November 2026 occurs at 14:54 UTC (20:23 IST by our conversion) and NASA lists it as a supermoon, a full Moon that comes within about 90 percent of perigee. NASA gives the Moon's perigee as about…"
@@ -137,7 +145,7 @@ window.VIDEOS = {
     {
       "id": "SFZ7IpdWvCk",
       "title": "Did SpaceX Just Catch a Starship Coming Back From Orbit?",
-      "views": 442,
+      "views": 443,
       "short": true,
       "date": "2026-11-19",
       "description": "Did SpaceX catch a Starship coming back from orbit? Yes: on Starship Flight 15 the tower arms at Starbase, Texas, caught the Starship upper stage for the first time, about 22.5 hours after lift-off. The ship deployed 26…"
@@ -145,7 +153,7 @@ window.VIDEOS = {
     {
       "id": "Ez36C62S2l4",
       "title": "The Sun Is 400 Times Wider Than the Moon, So Why Do They Match?",
-      "views": 890,
+      "views": 892,
       "short": true,
       "date": "2026-11-18",
       "description": "Why do the Sun and the Moon look the same size in our sky? NASA notes that the Sun's diameter is about 400 times the Moon's and that the Sun is also almost 400 times farther away, so the two fill nearly the same angle.…"
@@ -185,7 +193,7 @@ window.VIDEOS = {
     {
       "id": "Ncf513UPIqY",
       "title": "RemoveDEBRIS: How a Net Caught a Test Satellite in 2018",
-      "views": 43,
+      "views": 49,
       "short": true,
       "date": "2026-11-17",
       "description": "The University of Surrey said on 19 September 2018 that the RemoveDEBRIS satellite had used its on-board net in orbit, which it called the first demonstration in human history of active debris removal technology; the…"
@@ -281,7 +289,7 @@ window.VIDEOS = {
     {
       "id": "L9qt-7xH-14",
       "title": "Why GPS Can Fade Out After Sunset Near the Equator",
-      "views": 30,
+      "views": 32,
       "short": true,
       "date": "2026-11-14",
       "description": "After sunset, GPS signals can fade out. Low-density pockets of plasma called equatorial plasma bubbles can form in the ionosphere as night falls (NASA GOLD; Cai et al. 2020). Signals crossing such irregularities…"
@@ -325,6 +333,15 @@ window.VIDEOS = {
       "short": true,
       "date": "2026-11-13",
       "description": "Mercury is not the hottest planet. Venus is nearly twice as far from the Sun, yet its surface averages 464 degrees Celsius. On Mercury, the sunlit side reaches about 430 degrees, but with almost no atmosphere, the night…"
+    },
+    {
+      "id": "3HzJpWU78No",
+      "title": "BepiColombo Needs Nine Flybys Just to Stop at Mercury",
+      "views": 621,
+      "short": true,
+      "date": "2026-11-11",
+      "description": "BepiColombo is due to enter orbit around Mercury in November 2026. ESA's latest update, dated 6 October 2026, says the composite spacecraft will enter orbit around Mercury on 21 November 2026, and ESA's own timeline…",
+      "duration": "0:29"
     },
     {
       "id": "aOX1NjYzsks",
@@ -377,7 +394,7 @@ window.VIDEOS = {
     {
       "id": "vq99JQCKvYI",
       "title": "Moon South Pole Ice: How We Know It Is There, From LCROSS to Chandrayaan-3",
-      "views": 10,
+      "views": 12,
       "duration": "5:46",
       "date": "2026-11-04",
       "description": "Is there really ice in the dark craters at the Moon's south pole, and how would anyone know? India, the United States and China are all sending missions toward that region, and the argument for each of them rests on one…"
@@ -529,7 +546,7 @@ window.VIDEOS = {
     {
       "id": "_R1cUw2Ybh0",
       "title": "Nancy Grace Roman Space Telescope Explained: Launch, First Checks and What Comes Next",
-      "views": 12,
+      "views": 13,
       "duration": "5:19",
       "date": "2026-10-27",
       "description": "What can a telescope see when its view is a hundred times wider than Hubble's, and what has it done since its launch on 30 August 2026? NASA says the Nancy Grace Roman Space Telescope has a field of view at least 100…"
@@ -609,7 +626,7 @@ window.VIDEOS = {
     {
       "id": "U3fgxDJr9Y8",
       "title": "How Fiber Optics Work: Kao, Corning, Erbium Amplifiers and the Internet Under the Sea",
-      "views": 33,
+      "views": 34,
       "duration": "5:53",
       "date": "2026-10-26",
       "description": "How can a flash of light cross an ocean inside a thread of glass? In this video, we follow how that became possible, from a water jet in Geneva in 1841 to the amplifiers in today's cables, using primary sources: the…"
@@ -617,7 +634,7 @@ window.VIDEOS = {
     {
       "id": "PVn0zrqevXw",
       "title": "Space Debris Removal Explained: Magnets, Robot Arms, Drag Sails and the 5-Year Rule",
-      "views": 12,
+      "views": 14,
       "duration": "5:45",
       "date": "2026-10-26",
       "description": "How do you remove a dead satellite or a spent rocket stage from orbit, when nobody on board can steer it? ESA's model counts about 68,450 objects larger than 10 cm around Earth, only about 11,300 of them working…"
@@ -649,7 +666,7 @@ window.VIDEOS = {
     {
       "id": "AqME5XyTg8A",
       "title": "Who Invented the Internet? ARPANET, TCP/IP and the Web Born at CERN Explained",
-      "views": 17,
+      "views": 18,
       "duration": "5:45",
       "date": "2026-10-26",
       "description": "Who invented the internet? The question mixes up two different inventions. The internet is a network of networks, and the World Wide Web is a service that runs on it. In this video, we separate the two, using primary…"
@@ -777,7 +794,7 @@ window.VIDEOS = {
     {
       "id": "x3uxmcOns88",
       "title": "NASA Spinoff Myths Explained: Tang, Teflon, Velcro and the Real Story of Memory Foam",
-      "views": 9,
+      "views": 10,
       "duration": "5:29",
       "date": "2026-10-24",
       "description": "NASA has profiled more than 2,000 spinoffs, commercial products that use NASA technology or expertise, since 1976, yet the three items most often called NASA inventions are not among them. In this video, we trace Tang,…"
@@ -785,7 +802,7 @@ window.VIDEOS = {
     {
       "id": "Axm2vgJM--w",
       "title": "Mangalyaan (Mars Orbiter Mission) Explained: India's First Journey to Mars, 2013 to 2022",
-      "views": 43,
+      "views": 45,
       "duration": "6:16",
       "date": "2026-10-24",
       "description": "Reaching another planet asks a spacecraft to leave Earth, cross hundreds of millions of kilometres on its own, and then brake hard enough at the right moment to be captured. India's Mars Orbiter Mission, often called…"
@@ -813,6 +830,14 @@ window.VIDEOS = {
       "short": true,
       "date": "2026-10-24",
       "description": "India's Mars Orbiter Mission, often called Mangalyaan, was launched on 5 November 2013 by PSLV-C25 from Sriharikota and entered orbit around Mars on 24 September 2014. According to ISRO, India became the first country…"
+    },
+    {
+      "id": "MeRZcWfs1EQ",
+      "title": "The Indian Monsoon Explained: Sea Breeze or Moving Tropical Rain Belt (ITCZ)?",
+      "views": 13,
+      "duration": "6:15",
+      "date": "2026-10-23",
+      "description": "Why does the southwest monsoon reach Kerala around 1 June every year, and why does it take more than a month to cover India? We look at the old picture of the monsoon as a gigantic land-sea breeze (Halley, 1686), what…"
     },
     {
       "id": "ld5bzg6wAJ0",
@@ -970,7 +995,7 @@ window.VIDEOS = {
     {
       "id": "dw6lO5pBSpY",
       "title": "BepiColombo at Mercury Explained: Orbit on 21 November 2026",
-      "views": 46,
+      "views": 48,
       "duration": "5:27"
     },
     {
@@ -980,15 +1005,9 @@ window.VIDEOS = {
       "duration": "5:22"
     },
     {
-      "id": "MeRZcWfs1EQ",
-      "title": "The Indian Monsoon Explained: Sea Breeze or Moving Tropical Rain Belt (ITCZ)?",
-      "views": 13,
-      "duration": "6:16"
-    },
-    {
       "id": "8otmBst_VRo",
       "title": "Parker Solar Probe Explained: How the Fastest Spacecraft Reaches 192 km/s and Survives the Sun",
-      "views": 10,
+      "views": 11,
       "duration": "6:01"
     },
     {
@@ -1000,7 +1019,7 @@ window.VIDEOS = {
     {
       "id": "q2iit9eri_c",
       "title": "Where Did Your Phone Camera Come From? The CMOS Sensor From NASA's JPL",
-      "views": 10,
+      "views": 11,
       "duration": "5:45"
     },
     {
@@ -1042,7 +1061,7 @@ window.VIDEOS = {
     {
       "id": "VwxtwV5D-Yc",
       "title": "Why Is the Sea Salty but Rivers Are Not?",
-      "views": 78,
+      "views": 80,
       "short": true
     },
     {
@@ -1064,12 +1083,6 @@ window.VIDEOS = {
       "short": true
     },
     {
-      "id": "3HzJpWU78No",
-      "title": "BepiColombo Needs Nine Flybys Just to Stop at Mercury",
-      "views": 621,
-      "short": true
-    },
-    {
       "id": "PdLayUSvH3Y",
       "title": "What Is the Space Force's Classified Falcon 9 Payload?",
       "views": 219,
@@ -1078,7 +1091,7 @@ window.VIDEOS = {
     {
       "id": "1JeoU5E0Wq8",
       "title": "Marathon Space Blankets: Built on NASA Technology",
-      "views": 106,
+      "views": 107,
       "short": true
     },
     {
@@ -1160,5 +1173,5 @@ window.VIDEOS = {
       "short": true
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-07"
 };
