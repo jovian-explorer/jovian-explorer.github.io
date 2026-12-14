@@ -9,7 +9,7 @@ window.VIDEOS = {
     "id": "UCCXaTGdT28P09_WMwT2Z-8Q",
     "handle": "jovian_explorer",
     "title": "Jovian Explorer",
-    "subscribers": "39",
+    "subscribers": "41",
     "playlists": [
       {
         "id": "PLAhv0Xi9T5rw",
@@ -44,7 +44,7 @@ window.VIDEOS = {
       {
         "id": "PLeDUJ_o66ZlY",
         "title": "Astronomy",
-        "count": 113
+        "count": 116
       },
       {
         "id": "PLGZDzv6-DDT4",
@@ -55,9 +55,36 @@ window.VIDEOS = {
   },
   "videos": [
     {
+      "id": "d2_en704du4",
+      "title": "NASA IMAP Finds a Filament at the Edge of the Heliosphere",
+      "short": true,
+      "date": "2026-12-12",
+      "description": "NASA presented the first six months of results from its Interstellar Mapping and Acceleration Probe (IMAP) at the American Geophysical Union (AGU) meeting in San Francisco on 7 and 8 December 2026. IMAP sits at Lagrange…",
+      "duration": "0:49",
+      "views": 362
+    },
+    {
+      "id": "axsDEziwMh0",
+      "title": "Roman Telescope First Images: 7 Views Released by NASA",
+      "short": true,
+      "date": "2026-12-11",
+      "description": "NASA released the first seven images from the Nancy Grace Roman Space Telescope on Monday 7 December 2026, in a live stream from the American Geophysical Union (AGU) annual meeting in San Francisco. The images are at…",
+      "duration": "1:01",
+      "views": 217
+    },
+    {
+      "id": "JDiqoH7arOI",
+      "title": "Roman Telescope: 100 Times More Sky Than Hubble, and Why It Matters",
+      "short": true,
+      "date": "2026-12-11",
+      "description": "NASA says the Nancy Grace Roman Space Telescope has a field of view at least 100 times larger than Hubble's. Its Wide Field Instrument is a 300-megapixel infrared camera with 18 detectors, and each image covers a patch…",
+      "duration": "0:54",
+      "views": 183
+    },
+    {
       "id": "UGiot0zdIT8",
       "title": "MDA CHORUS Radar Satellites: Falcon 9 Launch Scheduled No Earlier Than 4 December",
-      "views": 363,
+      "views": 365,
       "short": true,
       "date": "2026-12-04",
       "description": "MDA's CHORUS Earth-observation constellation, two radar satellites, is listed on a SpaceX Falcon 9 launch from Space Launch Complex 40 at Cape Canaveral, no earlier than 4 December 2026 at 12:55 UTC (18:25 IST by our…"
@@ -65,7 +92,7 @@ window.VIDEOS = {
     {
       "id": "rZvWLFpa6j4",
       "title": "Gaia DR4: ESA Schedules Its Largest Data Release for 2 December",
-      "views": 81,
+      "views": 83,
       "short": true,
       "date": "2026-11-30",
       "description": "ESA says that Gaia Data Release 4 (DR4), the mission's first principal data release, is scheduled for Wednesday 2 December 2026, with a live broadcast on ESA Web TV from 14:45 to 16:30 CET (19:15 to 21:00 IST by our…"
@@ -73,7 +100,7 @@ window.VIDEOS = {
     {
       "id": "T51I1QEljIY",
       "title": "SN 2026ahvu: Type Ia Supernova in Galaxy NGC 1433, 50 Million Light-Years Away",
-      "views": 249,
+      "views": 254,
       "short": true,
       "date": "2026-11-28",
       "description": "A star has exploded in the barred spiral galaxy NGC 1433, and astronomers are watching it brighten. The supernova, named SN 2026ahvu, was discovered on 2 November 2026 by the Asteroid Terrestrial-impact Last Alert…"
@@ -81,7 +108,7 @@ window.VIDEOS = {
     {
       "id": "Ite0gbN8kzA",
       "title": "Hubble Space Telescope Reentry: NASA Asks Industry for Rescue Ideas Before 2032",
-      "views": 526,
+      "views": 527,
       "short": true,
       "date": "2026-11-28",
       "description": "NASA has asked industry how to boost, service or safely retire the Hubble Space Telescope, and replies close on Monday, 30 November 2026, at 3 p.m. EST. This Short explains why Hubble is slowly falling. The orbit…"
@@ -89,7 +116,7 @@ window.VIDEOS = {
     {
       "id": "kMmC5_jtjnc",
       "title": "Starship's Payload Capacity and What It Could Mean for Military Logistics",
-      "views": 149,
+      "views": 150,
       "short": true,
       "date": "2026-11-27",
       "description": "This Short compares Starship's design payload with a C-17 transport aircraft and with what the US Air Force Research Laboratory studies. Starship is designed to lift more than 100 tonnes to low Earth orbit, and a C-17…"
@@ -105,7 +132,7 @@ window.VIDEOS = {
     {
       "id": "2jLyUNKPRTQ",
       "title": "Mariner 4 and COSMIC-2: How Bent Radio Signals Measure Mars and Earth's Air",
-      "views": 168,
+      "views": 169,
       "short": true,
       "date": "2026-11-27",
       "description": "In July 1965, NASA's Mariner 4 passed behind Mars, so its radio signal crossed the Martian atmosphere on the way to Earth. Kliore and colleagues observed changes in the frequency, phase and amplitude of the signal and…"
@@ -113,7 +140,7 @@ window.VIDEOS = {
     {
       "id": "imofoA1DJlI",
       "title": "ESCAPADE: NASA's Twin Mars Probes Slingshot Past Earth Using Gravity and an Engine Burn",
-      "views": 177,
+      "views": 178,
       "short": true,
       "date": "2026-11-26",
       "description": "NASA's two ESCAPADE spacecraft recently swung past Earth on their way to Mars. They launched on 13 November 2025 on a Blue Origin New Glenn rocket, when Earth and Mars were on opposite sides of the Sun. NASA explains…"
@@ -121,7 +148,7 @@ window.VIDEOS = {
     {
       "id": "Rv60Hdl3UuE",
       "title": "Geminids 2026: Shooting Stars From an Asteroid, Peak on 14 December",
-      "views": 83,
+      "views": 87,
       "short": true,
       "date": "2026-11-20",
       "description": "Most meteor showers are produced by dust from comets, whereas NASA states that the Geminids originate from the asteroid 3200 Phaethon, about 5.1 km across, which orbits the Sun once every 1.4 years. Since Phaethon…"
@@ -137,7 +164,7 @@ window.VIDEOS = {
     {
       "id": "sgSaCbHHeFk",
       "title": "What Happened to Vulcan's 40 Amazon Leo Satellites?",
-      "views": 30,
+      "views": 31,
       "short": true,
       "date": "2026-11-19",
       "description": "What happened to Vulcan's 40 Amazon Leo satellites? They never reached orbit. ULA's Vulcan lifted off from Cape Canaveral at 17:40 UTC on 15 November 2026 and suffered an anomaly about 10 minutes into the flight; the…"
@@ -335,6 +362,50 @@ window.VIDEOS = {
       "description": "Mercury is not the hottest planet. Venus is nearly twice as far from the Sun, yet its surface averages 464 degrees Celsius. On Mercury, the sunlit side reaches about 430 degrees, but with almost no atmosphere, the night…"
     },
     {
+      "id": "VwxtwV5D-Yc",
+      "title": "Why Is the Sea Salty but Rivers Are Not?",
+      "views": 80,
+      "short": true,
+      "date": "2026-11-12",
+      "description": "Rivers pour into the sea every day, so why is the sea salty while the rivers taste fresh? River water does carry salt, but only about 120 milligrams of dissolved matter in each litre, while seawater holds about 35 grams…",
+      "duration": "0:51"
+    },
+    {
+      "id": "odaeJVsDX14",
+      "title": "Mars and Jupiter One Finger Apart in Leo: 16 November 2026, India",
+      "views": 93,
+      "short": true,
+      "date": "2026-11-12",
+      "description": "On the morning of 16 November 2026, Mars and Jupiter pass within about 1.2 degrees of each other in the constellation Leo. By our own arithmetic on JPL Horizons positions, the smallest separation as seen from the centre…",
+      "duration": "0:57"
+    },
+    {
+      "id": "rcxHW-o7mJE",
+      "title": "What Are China's Four Pathfinder Satellites Testing in Orbit?",
+      "views": 36,
+      "short": true,
+      "date": "2026-11-12",
+      "description": "What are China's four Pathfinder satellites testing in orbit? They test key instruments for future Chinese space science missions, including the Hongmeng plan and Kuafu-2. A Long March 2D launched the four satellites…",
+      "duration": "0:44"
+    },
+    {
+      "id": "dw6lO5pBSpY",
+      "title": "BepiColombo at Mercury Explained: Orbit on 21 November 2026",
+      "views": 50,
+      "duration": "5:26",
+      "date": "2026-11-11",
+      "description": "Why does it take a spacecraft eight years and nine flybys to stop at Mercury? BepiColombo, the joint mission of the European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA), is arriving at the…"
+    },
+    {
+      "id": "UIrYRPlh3Uk",
+      "title": "Gaganyaan G1: How the Indian Navy Will Recover the Crew Module From the Sea",
+      "views": 418,
+      "short": true,
+      "date": "2026-11-11",
+      "description": "Gaganyaan lands in the sea. On 10 April 2026 ISRO ran the second Integrated Air Drop Test (IADT-02) at Satish Dhawan Space Centre, Sriharikota: an Indian Air Force Chinook lifted a simulated crew module of about 5.7…",
+      "duration": "0:54"
+    },
+    {
       "id": "3HzJpWU78No",
       "title": "BepiColombo Needs Nine Flybys Just to Stop at Mercury",
       "views": 621,
@@ -342,6 +413,33 @@ window.VIDEOS = {
       "date": "2026-11-11",
       "description": "BepiColombo is due to enter orbit around Mercury in November 2026. ESA's latest update, dated 6 October 2026, says the composite spacecraft will enter orbit around Mercury on 21 November 2026, and ESA's own timeline…",
       "duration": "0:29"
+    },
+    {
+      "id": "PdLayUSvH3Y",
+      "title": "What Is the Space Force's Classified Falcon 9 Payload?",
+      "views": 219,
+      "short": true,
+      "date": "2026-11-11",
+      "description": "What is the Space Force's classified Falcon 9 payload? Neither SpaceX nor the Space Force has named it. USSF-432 launched from Vandenberg at 00:48 UTC on 7 November 2026 and reached its target orbit, but what it carries…",
+      "duration": "0:40"
+    },
+    {
+      "id": "1JeoU5E0Wq8",
+      "title": "Marathon Space Blankets: Built on NASA Technology",
+      "views": 107,
+      "short": true,
+      "date": "2026-11-11",
+      "description": "NASA Spinoff (2006) describes the material of the Space Blanket as a strong plastic, vacuum-metallized film with a highly efficient, infrared-reflective, vapour-deposited coating of aluminium, created lightweight to…",
+      "duration": "0:58"
+    },
+    {
+      "id": "dBIQo3flhPI",
+      "title": "The Moon Is Leaving Earth at 3.8 Centimetres a Year",
+      "views": 1428,
+      "short": true,
+      "date": "2026-11-11",
+      "description": "The Moon is moving away from Earth at about 3.8 centimetres a year. The Apollo 11 crew placed a laser retroreflector on the lunar surface on 21 July 1969, and observatories on Earth time laser pulses reflected from it.…",
+      "duration": "0:35"
     },
     {
       "id": "aOX1NjYzsks",
@@ -554,7 +652,7 @@ window.VIDEOS = {
     {
       "id": "wBxBrvOoluw",
       "title": "Gaganyaan G1 Explained: What ISRO's Uncrewed Flight With Vyommitra Must Prove",
-      "views": 55,
+      "views": 56,
       "duration": "6:33",
       "date": "2026-10-27",
       "description": "Before astronauts fly on Gaganyaan, ISRO plans an uncrewed rehearsal called G1. ISRO's latest statement, on 16 October 2026, says it is \"targeted for launch in 2026\", and a government reply of 6 August 2026 places it in…"
@@ -624,6 +722,14 @@ window.VIDEOS = {
       "description": "India's first Gaganyaan flight, G1, is planned to carry a robot instead of a crew. ISRO's latest statement, on 16 October 2026, says the mission is \"targeted for launch in 2026\", and a government reply of 6 August 2026…"
     },
     {
+      "id": "O0yMsHIyIA4",
+      "title": "Europa Clipper Explained: The Ocean, the December 2026 Earth Flyby and 49 Europa Flybys",
+      "views": 5,
+      "duration": "5:22",
+      "date": "2026-10-26",
+      "description": "What lies under the ice of Jupiter's moon Europa, and how will a spacecraft find out? NASA says the ocean there holds more than twice as much liquid water as all of Earth's oceans combined. In this video, we follow…"
+    },
+    {
       "id": "U3fgxDJr9Y8",
       "title": "How Fiber Optics Work: Kao, Corning, Erbium Amplifiers and the Internet Under the Sea",
       "views": 34,
@@ -650,7 +756,7 @@ window.VIDEOS = {
     {
       "id": "dSnEQB_aPgw",
       "title": "Sunita Williams and Starliner Explained: Why a Short Test Flight Became 286 Days in Orbit",
-      "views": 2,
+      "views": 3,
       "duration": "5:57",
       "date": "2026-10-26",
       "description": "How does a test flight planned for eight to fourteen days turn into 286 days in space? In this video, we follow the Starliner Crew Flight Test of Suni Williams and Butch Wilmore, using NASA's own pages and its…"
@@ -666,7 +772,7 @@ window.VIDEOS = {
     {
       "id": "AqME5XyTg8A",
       "title": "Who Invented the Internet? ARPANET, TCP/IP and the Web Born at CERN Explained",
-      "views": 18,
+      "views": 20,
       "duration": "5:45",
       "date": "2026-10-26",
       "description": "Who invented the internet? The question mixes up two different inventions. The internet is a network of networks, and the World Wide Web is a service that runs on it. In this video, we separate the two, using primary…"
@@ -754,7 +860,7 @@ window.VIDEOS = {
     {
       "id": "E-nwuvewmdY",
       "title": "Solar Storms and the Internet: What Would Happen to Power Grids and Undersea Cables?",
-      "views": 11,
+      "views": 12,
       "duration": "5:37",
       "date": "2026-10-25",
       "description": "What would a severe solar storm do to our power grids, and could it really cut the undersea cables that carry the internet? In this video, we follow the current from the Sun to the ground. A coronal mass ejection shakes…"
@@ -770,7 +876,7 @@ window.VIDEOS = {
     {
       "id": "RbFhBYpE9JY",
       "title": "Starlink and the Geomagnetic Storm of February 2022: Why 38 Satellites Were Lost",
-      "views": 62,
+      "views": 64,
       "duration": "5:46",
       "date": "2026-10-25",
       "description": "How can a storm that most people on the ground never noticed bring down 38 new satellites? On 3 February 2022 a Falcon 9 launched 49 Starlink satellites into a low orbit near 210 km, from which they raise themselves to…"
@@ -794,7 +900,7 @@ window.VIDEOS = {
     {
       "id": "x3uxmcOns88",
       "title": "NASA Spinoff Myths Explained: Tang, Teflon, Velcro and the Real Story of Memory Foam",
-      "views": 10,
+      "views": 13,
       "duration": "5:29",
       "date": "2026-10-24",
       "description": "NASA has profiled more than 2,000 spinoffs, commercial products that use NASA technology or expertise, since 1976, yet the three items most often called NASA inventions are not among them. In this video, we trace Tang,…"
@@ -835,9 +941,81 @@ window.VIDEOS = {
       "id": "MeRZcWfs1EQ",
       "title": "The Indian Monsoon Explained: Sea Breeze or Moving Tropical Rain Belt (ITCZ)?",
       "views": 13,
-      "duration": "6:15",
+      "duration": "6:16",
       "date": "2026-10-23",
       "description": "Why does the southwest monsoon reach Kerala around 1 June every year, and why does it take more than a month to cover India? We look at the old picture of the monsoon as a gigantic land-sea breeze (Halley, 1686), what…"
+    },
+    {
+      "id": "8otmBst_VRo",
+      "title": "Parker Solar Probe Explained: How the Fastest Spacecraft Reaches 192 km/s and Survives the Sun",
+      "views": 14,
+      "duration": "6:01",
+      "date": "2026-10-23",
+      "description": "On 24 December 2024, NASA's Parker Solar Probe passed 3.8 million miles (6.1 million km) from the Sun's surface at about 430,000 mph (about 192 km/s), the fastest any human-made object has travelled. This video explains…"
+    },
+    {
+      "id": "wpwjtjnGOKM",
+      "title": "GPS and Einstein's Relativity: Why Satellite Clocks Need a 38 Microsecond Daily Correction",
+      "views": 43,
+      "duration": "6:32",
+      "date": "2026-10-23",
+      "description": "Before every GPS satellite is launched, its atomic clock is deliberately set to the wrong frequency. In this video we look at where this correction comes from. A receiver measures the travel time of each satellite…"
+    },
+    {
+      "id": "q2iit9eri_c",
+      "title": "Where Did Your Phone Camera Come From? The CMOS Sensor From NASA's JPL",
+      "views": 11,
+      "duration": "5:44",
+      "date": "2026-10-23",
+      "description": "Almost everyone now carries a camera in a phone, and the light sensor inside it is often said to descend from the charge-coupled device (CCD) that astronomers used. The CCD was invented in 1969 by Willard Boyle and…"
+    },
+    {
+      "id": "QQbhA0llNqQ",
+      "title": "Did Black Holes Give Us Wi-Fi? The CSIRO Patent, Indoor Echoes and OFDM",
+      "views": 3,
+      "duration": "6:54",
+      "date": "2026-10-23",
+      "description": "Was Wi-Fi invented by astronomers hunting black holes? This video follows the CSIRO team that solved the multipath problem of indoor wireless networks, and checks the story against the scientists' own words, US Patent…"
+    },
+    {
+      "id": "jGcOUCJbDy0",
+      "title": "Kessler Syndrome Explained: Space Debris, Satellite Collisions and the Rules to Limit Them",
+      "views": 30,
+      "duration": "6:53",
+      "date": "2026-10-22",
+      "description": "Could collisions between satellites and their fragments make some orbits around Earth too dangerous to use? We follow the prediction of Kessler and Cour-Palais (1978), the collision of Iridium 33 and Cosmos 2251 (2009),…"
+    },
+    {
+      "id": "txNkhfqiEKs",
+      "title": "Exoplanet Transits Explained: How Kepler and TESS Find Planets Around Other Stars",
+      "views": 30,
+      "duration": "5:28",
+      "date": "2026-10-22",
+      "description": "Most planets around other stars are far too faint and too close to their stars to be seen. A telescope can still find them, because a planet that passes in front of its star makes the star slightly dimmer, and this…"
+    },
+    {
+      "id": "D5s1jYEszwc",
+      "title": "Gaganyaan Explained: How ISRO Tests the Escape System, Parachutes and Crew",
+      "views": 60,
+      "duration": "5:58",
+      "date": "2026-10-22",
+      "description": "Gaganyaan is India's human spaceflight programme: the Indian Space Research Organisation (ISRO) plans to launch a crew of three to a 400 km orbit for three days and land them in Indian sea waters. This video follows…"
+    },
+    {
+      "id": "UCbJHFcEj3M",
+      "title": "What If the 1859 Carrington Solar Storm Hit Today? Grids, Satellites and GPS",
+      "views": 2,
+      "duration": "6:37",
+      "date": "2026-10-22",
+      "description": "The solar storm of September 1859 is the largest in the record. This video looks at what it actually did, with aurorae seen down to latitudes of 25 degrees and telegraph lines that sparked and could be worked on the…"
+    },
+    {
+      "id": "fSU9F9by2PA",
+      "title": "Auroras Explained: Their Colours, the May 2024 Superstorm and the Red Glow over Ladakh",
+      "views": 8,
+      "duration": "5:48",
+      "date": "2026-10-22",
+      "description": "On the night of 10 to 11 May 2024, the all-sky cameras of the Indian Institute of Astrophysics (IIA) at Hanle and Merak in Ladakh recorded a red auroral glow. This video explains how aurora is made, why oxygen and…"
     },
     {
       "id": "ld5bzg6wAJ0",
@@ -993,114 +1171,6 @@ window.VIDEOS = {
       "duration": "2:36"
     },
     {
-      "id": "dw6lO5pBSpY",
-      "title": "BepiColombo at Mercury Explained: Orbit on 21 November 2026",
-      "views": 48,
-      "duration": "5:27"
-    },
-    {
-      "id": "O0yMsHIyIA4",
-      "title": "Europa Clipper Explained: The Ocean, the December 2026 Earth Flyby and 49 Europa Flybys",
-      "views": 5,
-      "duration": "5:22"
-    },
-    {
-      "id": "8otmBst_VRo",
-      "title": "Parker Solar Probe Explained: How the Fastest Spacecraft Reaches 192 km/s and Survives the Sun",
-      "views": 11,
-      "duration": "6:01"
-    },
-    {
-      "id": "wpwjtjnGOKM",
-      "title": "GPS and Einstein's Relativity: Why Satellite Clocks Need a 38 Microsecond Daily Correction",
-      "views": 43,
-      "duration": "6:32"
-    },
-    {
-      "id": "q2iit9eri_c",
-      "title": "Where Did Your Phone Camera Come From? The CMOS Sensor From NASA's JPL",
-      "views": 11,
-      "duration": "5:45"
-    },
-    {
-      "id": "QQbhA0llNqQ",
-      "title": "Did Black Holes Give Us Wi-Fi? The CSIRO Patent, Indoor Echoes and OFDM",
-      "views": 3,
-      "duration": "6:54"
-    },
-    {
-      "id": "jGcOUCJbDy0",
-      "title": "Kessler Syndrome Explained: Space Debris, Satellite Collisions and the Rules to Limit Them",
-      "views": 28,
-      "duration": "6:54"
-    },
-    {
-      "id": "txNkhfqiEKs",
-      "title": "Exoplanet Transits Explained: How Kepler and TESS Find Planets Around Other Stars",
-      "views": 30,
-      "duration": "5:28"
-    },
-    {
-      "id": "D5s1jYEszwc",
-      "title": "Gaganyaan Explained: How ISRO Tests the Escape System, Parachutes and Crew",
-      "views": 58,
-      "duration": "5:59"
-    },
-    {
-      "id": "UCbJHFcEj3M",
-      "title": "What If the 1859 Carrington Solar Storm Hit Today? Grids, Satellites and GPS",
-      "views": 2,
-      "duration": "6:37"
-    },
-    {
-      "id": "fSU9F9by2PA",
-      "title": "Auroras Explained: Their Colours, the May 2024 Superstorm and the Red Glow over Ladakh",
-      "views": 8,
-      "duration": "5:49"
-    },
-    {
-      "id": "VwxtwV5D-Yc",
-      "title": "Why Is the Sea Salty but Rivers Are Not?",
-      "views": 80,
-      "short": true
-    },
-    {
-      "id": "odaeJVsDX14",
-      "title": "Mars and Jupiter One Finger Apart in Leo: 16 November 2026, India",
-      "views": 92,
-      "short": true
-    },
-    {
-      "id": "rcxHW-o7mJE",
-      "title": "What Are China's Four Pathfinder Satellites Testing in Orbit?",
-      "views": 35,
-      "short": true
-    },
-    {
-      "id": "UIrYRPlh3Uk",
-      "title": "Gaganyaan G1: How the Indian Navy Will Recover the Crew Module From the Sea",
-      "views": 417,
-      "short": true
-    },
-    {
-      "id": "PdLayUSvH3Y",
-      "title": "What Is the Space Force's Classified Falcon 9 Payload?",
-      "views": 219,
-      "short": true
-    },
-    {
-      "id": "1JeoU5E0Wq8",
-      "title": "Marathon Space Blankets: Built on NASA Technology",
-      "views": 107,
-      "short": true
-    },
-    {
-      "id": "dBIQo3flhPI",
-      "title": "The Moon Is Leaving Earth at 3.8 Centimetres a Year",
-      "views": 1400,
-      "short": true
-    },
-    {
       "id": "bUXR0-Xc8h0",
       "title": "NASA's Perseverance Rover Sets the Off-World Driving Distance Record",
       "views": 26,
@@ -1173,5 +1243,5 @@ window.VIDEOS = {
       "short": true
     }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
 };
